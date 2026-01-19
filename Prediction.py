@@ -6,9 +6,9 @@ import random
 MODEL_PATH = 'mnist_digit_model.h5'
 try:
     model = tf.keras.models.load_model(MODEL_PATH)
-    print("✅ Model loaded successfully.")
+    print("Model loaded successfully.")
 except Exception as e:
-    print(f"❌ Error loading model: {e}")
+    print(f"Error loading model: {e}")
     model = None
 
 def predict_custom_matrix(image_matrix):
@@ -27,7 +27,7 @@ def predict_custom_matrix(image_matrix):
 
     # 2. Validate Shape
     if input_data.shape != (28, 28):
-        print(f"❌ Error: Matrix must be 28x28! Received: {input_data.shape}")
+        print(f"Error: Matrix must be 28x28! Received: {input_data.shape}")
         return
 
     # 3. Preprocess
@@ -46,8 +46,8 @@ def predict_custom_matrix(image_matrix):
     print(predictions)
     confidence = np.max(predictions) * 100
 
-    print(f"🤖 AI Prediction: {predicted_digit}")
-    print(f"📊 Confidence:    {confidence:.2f}%")
+    print(f"AI Prediction: {predicted_digit}")
+    print(f"Confidence:    {confidence:.2f}%")
     return predicted_digit
 
 # if __name__ == "__main__":

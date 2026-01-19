@@ -58,7 +58,7 @@ def train_model(x,y):
     # 6. Save the Model
     model_filename = "mnist_digit_model.h5"
     model.save(model_filename)
-    print(f"\n✅ Model saved successfully as '{model_filename}'")
+    print(f"\n Model saved successfully as '{model_filename}'")
     print(f"now run your interface script!")
 
 # train_model()
