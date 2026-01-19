@@ -92,28 +92,4 @@ python gui_digit_detection.py
 * Click **Predict** to see the digit recognized.
 * Click **Send to STM32** to transmit via UART.
 
-2. **Training the CNN Model (Optional)**
 
-```bash
-python train_model.py
-```
-
-* Only needed if you want to train your own model.
-
----
-
-## File Structure
-
-```
-DigitDetection/
-│
-├── gui_digit_detection.py   # Tkinter GUI with digit canvas
-├── train_model.py           # CNN model training script
-├── digit_detection_uart.py  # Core prediction & UART communication
-├── model.h5                 # Pre-trained CNN model
-├── requirements.txt
-├── README.md
-└── utils/
-    ├── preprocessing.py     # Image preprocessing functions
-    └── uart_comm.py         # UART communication helper
-```
